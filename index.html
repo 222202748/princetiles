@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prince Tiles – Premium Tile Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-logo">Prince <span>Tiles</span></div>
+        <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <nav class="nav-container">
+            <a href="#home" class="logo">Prince <span>Tiles</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="designs.html" class="nav-link">Designs</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="#contact" class="btn-nav">Get Free Quote</a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-grid"></div>
+            <div class="hero-blob blob1"></div>
+            <div class="hero-blob blob2"></div>
+            <div class="hero-blob blob3"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-eyebrow reveal-text">Chennai's Premier Tile Supplier</p>
+            <h1 class="hero-title">
+                <span class="line">Elevate Every</span>
+                <span class="line accent-line">Surface.</span>
+            </h1>
+            <p class="hero-desc reveal-text">Transform your spaces with exquisite ceramic, porcelain & natural stone tiles. Over 20,000 projects completed across Chennai with guaranteed perfection.</p>
+            <div class="hero-actions">
+                <a href="#gallery" class="btn-primary">
+                    <span>Explore Gallery</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn-outline">
+                    <i class="fas fa-phone"></i>
+                    <span>Free Consultation</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <strong>20000+</strong>
+                    <span>Projects Done</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <strong>10+</strong>
+                    <span>Years Experience</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <strong>100%</strong>
+                    <span>Satisfaction</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="tile-mosaic">
+                <div class="mosaic-tile t1"></div>
+                <div class="mosaic-tile t2"></div>
+                <div class="mosaic-tile t3"></div>
+                <div class="mosaic-tile t4"></div>
+                <div class="mosaic-tile t5"></div>
+                <div class="mosaic-tile t6"></div>
+                <div class="mosaic-tile t7"></div>
+                <div class="mosaic-tile t8"></div>
+                <div class="mosaic-tile t9"></div>
+                <div class="mosaic-badge">
+                    <i class="fas fa-star"></i>
+                    <strong>4.9/5</strong>
+                    <span>Rating</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-dot"></div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- Marquee Banner -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <span>Ceramic Tiles</span><span class="dot">✦</span>
+            <span>Porcelain</span><span class="dot">✦</span>
+            <span>Vitrified Tiles</span><span class="dot">✦</span>
+            <span>Natural Stone</span><span class="dot">✦</span>
+            <span>Floor Tiles</span><span class="dot">✦</span>
+            <span>Wall Tiles</span><span class="dot">✦</span>
+            <span>Custom Design</span><span class="dot">✦</span>
+            <span>Expert Installation</span><span class="dot">✦</span>
+            <span>Ceramic Tiles</span><span class="dot">✦</span>
+            <span>Porcelain</span><span class="dot">✦</span>
+            <span>Vitrified Tiles</span><span class="dot">✦</span>
+            <span>Natural Stone</span><span class="dot">✦</span>
+            <span>Floor Tiles</span><span class="dot">✦</span>
+            <span>Wall Tiles</span><span class="dot">✦</span>
+            <span>Custom Design</span><span class="dot">✦</span>
+            <span>Expert Installation</span><span class="dot">✦</span>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">What We Offer</p>
+                <h2 class="section-title">Complete Tile <em>Solutions</em></h2>
+                <p class="section-desc">From selection to installation, we handle every aspect of your tiling project with precision and care.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-reveal>
+                    <div class="service-number">01</div>
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>Tile Supply</h3>
+                    <p>Premium ceramic, porcelain, vitrified, and natural stone tiles sourced from world-leading manufacturers.</p>
+                    <div class="service-tags">
+                        <span>Ceramic</span><span>Porcelain</span><span>Stone</span>
+                    </div>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+             
+                <div class="service-card" data-reveal>
+                    <div class="service-number">03</div>
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <h3>Design Consultation</h3>
+                    <p>Expert guidance on tile selection, patterns, and layouts tailored to match your aesthetic vision.</p>
+                    <div class="service-tags">
+                        <span>3D Mockup</span><span>Patterns</span><span>Colors</span>
+                    </div>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            
+                <div class="service-card" data-reveal>
+                    <div class="service-number">06</div>
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>After-Sales Support</h3>
+                    <p>Dedicated post-installation warranty, maintenance guidance, and responsive support team.</p>
+                    <div class="service-tags">
+                        <span>Warranty</span><span>Maintenance</span><span>Support</span>
+                    </div>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">Our Portfolio</p>
+                <h2 class="section-title">Recent <em>Projects</em></h2>
+                <p class="section-desc">A selection of our finest installations across residential and commercial spaces.</p>
+            </div>
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="floor">Flooring</button>
+                <button class="filter-btn" data-filter="wall">Wall Tiles</button>
+                <button class="filter-btn" data-filter="bathroom">Bathroom</button>
+                <button class="filter-btn" data-filter="kitchen">Kitchen</button>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item" data-category="floor" data-reveal>
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #c9b99a, #a08c6e);">
+                        <div class="tile-pattern p1"></div>
+                    </div>
+                    <div class="gallery-info">
+                        <span class="gallery-tag">Flooring</span>
+                        <h4>Italian Marble Floor</h4>
+                        <p>Luxury villa, Chennai</p>
+                    </div>
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-expand-alt"></i>
+                            <span>View Project</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item large" data-category="bathroom" data-reveal>
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #5c7a6e, #3d5a52);">
+                        <div class="tile-pattern p2"></div>
+                    </div>
+                    <div class="gallery-info">
+                        <span class="gallery-tag">Bathroom</span>
+                        <h4>Spa-Style Bathroom</h4>
+                        <p>Residential, Adyar</p>
+                    </div>
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-expand-alt"></i>
+                            <span>View Project</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wall" data-reveal>
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #8b9dc3, #5a6fa8);">
+                        <div class="tile-pattern p3"></div>
+                    </div>
+                    <div class="gallery-info">
+                        <span class="gallery-tag">Wall Tiles</span>
+                        <h4>Feature Wall Design</h4>
+                        <p>Office, T. Nagar</p>
+                    </div>
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-expand-alt"></i>
+                            <span>View Project</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="kitchen" data-reveal>
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #d4a574, #b8815a);">
+                        <div class="tile-pattern p4"></div>
+                    </div>
+                    <div class="gallery-info">
+                        <span class="gallery-tag">Kitchen</span>
+                        <h4>Modern Kitchen Backsplash</h4>
+                        <p>Apartment, Anna Nagar</p>
+                    </div>
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-expand-alt"></i>
+                            <span>View Project</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item large" data-category="floor" data-reveal>
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #3d3d3d, #1a1a1a);">
+                        <div class="tile-pattern p5"></div>
+                    </div>
+                    <div class="gallery-info">
+                        <span class="gallery-tag">Flooring</span>
+                        <h4>Polished Porcelain Floor</h4>
+                        <p>Commercial, Nungambakkam</p>
+                    </div>
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-expand-alt"></i>
+                            <span>View Project</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="bathroom" data-reveal>
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #c8a8c8, #9a6b9a);">
+                        <div class="tile-pattern p6"></div>
+                    </div>
+                    <div class="gallery-info">
+                        <span class="gallery-tag">Bathroom</span>
+                        <h4>Mosaic Shower Room</h4>
+                        <p>Villa, ECR</p>
+                    </div>
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-expand-alt"></i>
+                            <span>View Project</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-inner">
+                <div class="about-visual" data-reveal>
+                    <div class="about-img-wrap">
+                        <div class="about-img-main">
+                            <div class="about-pattern"></div>
+                            <div class="about-badge-exp">
+                                <strong>10+</strong>
+                                <span>Years of Excellence</span>
+                            </div>
+                        </div>
+                        <div class="about-img-secondary">
+                            <div class="about-pattern2"></div>
+                        </div>
+                    </div>
+                    <div class="about-stats-side">
+                        <div class="side-stat">
+                            <strong>20000+</strong>
+                            <span>Happy Clients</span>
+                        </div>
+                        <div class="side-stat">
+                            <strong>30000+</strong>
+                            <span>Tile Designs</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text" data-reveal>
+                    <p class="section-eyebrow">About Prince Tiles</p>
+                    <h2 class="section-title left">Chennai's Most Trusted <em>Tile Partner</em></h2>
+                    <p class="about-lead">Founded in 2016, Prince Tiles has built a reputation for delivering exceptional tile solutions across residential, commercial, and industrial projects throughout Chennai.</p>
+                    <p class="about-body">We combine premium products from world-class manufacturers with skilled craftsmanship and meticulous attention to detail. we Will Supply the Tiles on time and within budget.</p>
+                    <div class="about-features">
+        
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>3D Design Preview Before Work</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Transparent Pricing – No Hidden Costs</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Same-Week Tiles Supply</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn-primary mt-btn">
+                        <span>Work With Us</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Counter Section -->
+    <section class="counter-section">
+        <div class="container">
+            <div class="counters-grid">
+                <div class="counter-item" data-reveal>
+                    <i class="fas fa-project-diagram"></i>
+                    <h3 class="counter-num" data-target="20000">0</h3>
+                    <span class="counter-plus">+</span>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="counter-item" data-reveal>
+                    <i class="fas fa-users"></i>
+                    <h3 class="counter-num" data-target="19800">0</h3>
+                    <span class="counter-plus">+</span>
+                    <p>Happy Customers</p>
+                </div>
+                <div class="counter-item" data-reveal>
+                    <i class="fas fa-calendar-check"></i>
+                    <h3 class="counter-num" data-target="10">0</h3>
+                    <span class="counter-plus">+</span>
+                    <p>Years Experience</p>
+                </div>
+                <div class="counter-item" data-reveal>
+                    <i class="fas fa-award"></i>
+                    <h3 class="counter-num" data-target="50">0</h3>
+                    <span class="counter-plus">+</span>
+                    <p>Brand Partners</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">Client Reviews</p>
+                <h2 class="section-title">What Our Customers <em>Say</em></h2>
+            </div>
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <div class="testimonial-card">
+                        <div class="t-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="t-text">"Prince Tiles completely transformed our home. The Italian marble flooring in our living room is absolutely stunning. The team was professional, punctual, and the finish is immaculate."</p>
+                        <div class="t-author">
+                            <div class="t-avatar">RK</div>
+                            <div>
+                                <strong>Rajesh Kumar</strong>
+                                <span>Villa Owner, Besant Nagar</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="t-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="t-text">"Outstanding service from consultation to completion. They helped us choose the perfect tiles for our restaurant, and the result exceeded all expectations. Highly recommended!"</p>
+                        <div class="t-author">
+                            <div class="t-avatar">PM</div>
+                            <div>
+                                <strong>Priya Mohan</strong>
+                                <span>Restaurant Owner, T. Nagar</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="t-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="t-text">"We renovated all 4 bathrooms using Prince Tiles. The attention to detail, especially with the mosaic work, is extraordinary. Worth every rupee. Our home looks like a luxury hotel now."</p>
+                        <div class="t-author">
+                            <div class="t-avatar">AV</div>
+                            <div>
+                                <strong>Arjun Venkatesh</strong>
+                                <span>Homeowner, Adyar</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="t-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="t-text">"Best tile contractor in Chennai, period. They completed our 3,000 sq ft office in just 8 days with zero mess and perfect quality. The after-sales support is also excellent."</p>
+                        <div class="t-author">
+                            <div class="t-avatar">SK</div>
+                            <div>
+                                <strong>Suresh Krishnamurthy</strong>
+                                <span>IT Company Director, OMR</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="t-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="t-text">"I was amazed by the 3D design preview they provided before starting work. It matched exactly what was installed. Very professional team and great quality tiles at competitive prices."</p>
+                        <div class="t-author">
+                            <div class="t-avatar">DN</div>
+                            <div>
+                                <strong>Deepa Nair</strong>
+                                <span>Architect, Anna Nagar</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials-controls">
+                    <button class="t-btn" id="tPrev"><i class="fas fa-arrow-left"></i></button>
+                    <div class="t-dots" id="tDots"></div>
+                    <button class="t-btn" id="tNext"><i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">Get In Touch</p>
+                <h2 class="section-title">Start Your <em>Project</em></h2>
+                <p class="section-desc">Get a free consultation and quote within 24 hours. We serve all areas across Chennai.</p>
+            </div>
+            <div class="contact-inner">
+                <div class="contact-info" data-reveal>
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Visit Our Showroom</h4>
+                            <p>Kundrathur, No 1/729, Sriperumbudur Main Road, Kalattipet, Sirukalathur, Tamil Nadu 600069</p>
+                            <a href="https://maps.google.com/?cid=14612575471826842402&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYASAA&hl=en&gl=IN&source=embed" target="_blank" style="color: var(--gold); text-decoration: none; margin-top: 5px; display: inline-block;">Get Directions <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Call Us Anytime</h4>
+                            <p><a href="tel:+917338770355">+91 73387 70355</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p><a href="mailto:info@princetiles.in">info@princetiles.in</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Mon – Sat: 9:00 AM – 7:00 PM</p>
+                            <p>Sun: 10:00 AM – 4:00 PM</p>
+                        </div>
+                    </div>
+                    <!-- <div class="social-links">
+                        <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div> -->
+                </div>
+                <div class="contact-form-wrap" data-reveal>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.68288!2d80.0641783!3d12.9868288!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a528b4c7c2682cd%3A0xcaca4bf88bd33322!2sPrince%20Tiles!5e0!3m2!1sen!2sin!4v1712061600000!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    <form class="contact-form" id="contactForm">
+                        <h3>Request a Free Quote</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" placeholder="Your full name" required>
+                                <span class="form-error" id="nameError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+                                <span class="form-error" id="phoneError"></span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com">
+                            <span class="form-error" id="emailError"></span>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service">Service Required</label>
+                                <select id="service" name="service">
+                                    <option value="">Select a service</option>
+                                    <option value="supply">Tile Supply</option>
+                                    <option value="design">Design Consultation</option>
+                                    <option value="renovation">Area Measurement</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="area">Project Area (sq.ft)</label>
+                                <input type="number" id="area" name="area" placeholder="e.g. 500">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Project Details</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your project..." rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit" id="submitBtn">
+                            <span id="btnText">Send Request</span>
+                            <i class="fas fa-paper-plane" id="btnIcon"></i>
+                        </button>
+                        <div class="form-success" id="formSuccess">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Thank you! We'll contact you within 24 hours.</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">Prince <span>Tiles</span></a>
+                    <p>Chennai's most trusted tile specialist since 2016. Premium quality, expert installation, lasting beauty.</p>
+                    <!-- <div class="social-links">
+                        <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div> -->
+                </div>
+                <div class="footer-links-col">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#about">About Us</a>
+                    <a href="designs.html">Designs</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Services</h4>
+                    <a href="#services">Tile Supply</a>
+                    <a href="#services">Design Consultation</a>
+                    <a href="#services">Area Measurement</a>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Contact</h4>
+                    <a href="tel:+917338770355"><i class="fas fa-phone"></i> +91 73387 70355</a>
+                    <a href="mailto:info@princetiles.in"><i class="fas fa-envelope"></i> info@princetiles.in</a>
+                    <a href="https://maps.google.com/?cid=14612575471826842402&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYASAA&hl=en&gl=IN&source=embed" target="_blank"><i class="fas fa-map-marker-alt"></i> Kundrathur, Chennai</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Prince Tiles. All rights reserved. | Crafted with ♥ in Chennai</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917338770355" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span>Chat with us</span>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+        <div class="lightbox-content" id="lightboxContent"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
